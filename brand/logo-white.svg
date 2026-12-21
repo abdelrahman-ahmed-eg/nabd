@@ -1,7 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="نبض">
-  <rect width="512" height="512" rx="116" fill="#b3121b"/>
-  <path d="M256 438C256 438 96 344 96 216 96 152 146 104 208 104c26 0 48 12 48 12s22-12 48-12c62 0 112 48 112 112 0 128-160 222-160 222z"
-        fill="none" stroke="#ffffff" stroke-width="26" stroke-linejoin="round"/>
-  <path d="M104 268h74l26-52 30 104 34-86 22 34h118"
-        fill="none" stroke="#ffffff" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512" role="img" aria-label="نبض"><title>نبض</title><path d="M32 56 C32 56 7 40.5 7 23.5 C7 13.8 14.2 7 22.4 7 C27 7 30.6 9.6 32 12.6 C33.4 9.6 37 7 41.6 7 C49.8 7 57 13.8 57 23.5 C57 40.5 32 56 32 56 Z" fill="#FBF3EC"/><path d="M11.5 32.5 H21 L25.4 25 L30.6 40 L34.6 32.5 H52.5" fill="none" stroke="#C9A227" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
