@@ -1,27 +1,27 @@
 {
-  "name": "نبض — دليل مستشفيات مصر",
-  "short_name": "نبض",
-  "description": "دليل مستشفيات ومراكز في محافظات مصر: أقرب المستشفيات، تخصصات، وزر إسعاف 123.",
-  "lang": "ar",
-  "dir": "rtl",
-  "start_url": "./index.html",
-  "scope": "./",
-  "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#f4f5f7",
-  "theme_color": "#b3121b",
-  "icons": [
-    {
-      "src": "brand/icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
-    },
-    {
-      "src": "brand/icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "maskable"
-    }
-  ]
+ "name": "نبض — دليل مستشفيات مصر",
+ "short_name": "نبض",
+ "description": "دليل مستشفيات ومراكز في محافظات مصر: أقرب المستشفيات، تخصصات، وزر إسعاف 123.",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#FBF3EC",
+ "theme_color": "#5E0B15",
+ "icons": [
+  {
+   "src": "brand/icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  },
+  {
+   "src": "brand/icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "maskable"
+  }
+ ]
 }
