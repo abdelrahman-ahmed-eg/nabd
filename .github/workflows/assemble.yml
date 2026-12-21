@@ -1,0 +1,22 @@
+name: assemble-index
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild index.html
+        run: |
+          cat b01 b02 b03 | base64 -d | gunzip -c > index.html
+          rm -f b01 b02 b03 payload.b64 payload.gz index.html.gz p1.bin p2.bin p3.bin
+          ls -l index.html
+      - name: Commit result
+        run: |
+          git config user.name "nabd-deploy"
+          git config user.email "nabd-deploy@users.noreply.github.com"
+          git add -A
+          git commit -m "Assemble index.html from base64 parts"
+          git push
